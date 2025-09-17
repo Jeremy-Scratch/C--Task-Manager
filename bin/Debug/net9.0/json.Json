@@ -1,0 +1,23 @@
+[
+  {
+    "ID": 1,
+    "Description": "lavar el ba\u00F1o",
+    "State": "In_progress",
+    "CreatedAt": "2025-09-15T17:34:55.7483524-04:00",
+    "UpdatedAt": "0001-01-01T00:00:00"
+  },
+  {
+    "ID": 2,
+    "Description": "wash the dishes",
+    "State": "complete",
+    "CreatedAt": "2025-09-15T17:35:38.6766867-04:00",
+    "UpdatedAt": "2025-09-15T17:36:09.6192598-04:00"
+  },
+  {
+    "ID": 3,
+    "Description": "walk the dog",
+    "State": "Incomplete",
+    "CreatedAt": "2025-09-15T17:35:51.3956716-04:00",
+    "UpdatedAt": "2025-09-15T17:36:38.0513684-04:00"
+  }
+]
