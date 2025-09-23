@@ -22,3 +22,28 @@ The project manages tasks by saving them in a local .Json file.
 • IDE: Developed using Visual Studio Code.
 
 PROJECT LINK     https://roadmap.sh/projects/task-tracker
+
+## Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Jeremy-Scratch/C--TaskManager.git
+   cd C#-Task-Manager
+
+2. Restore required packages:
+
+    ```bash
+    dotnet restore
+## Usage
+
+1. Build the project:
+
+    ```bash
+    dotnet build
+
+2. Run the application:
+
+    ```bash
+    dotnet run 
+    ```
